@@ -1,6 +1,6 @@
 # Remote Screen – Privacy Policy
 
-Last updated: December 9th, 2026
+Last updated: December 17th, 2026
 
 Remote Screen ("the app") is developed by instyle ("we"). This policy explains what data the app
 handles.
