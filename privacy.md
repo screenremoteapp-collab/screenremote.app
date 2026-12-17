@@ -37,4 +37,4 @@ The app is not directed at children under 13, and we do not knowingly collect da
 We may update this policy. Changes will be posted on this page.
 
 ## Contact
-screenremote.app@gmail.com
+instyle.develop@gmail.com
