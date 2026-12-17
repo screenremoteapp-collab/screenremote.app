@@ -1,8 +1,8 @@
-# Screen Remote – Privacy Policy
+# Remote Screen – Privacy Policy
 
 Last updated: December 9th, 2026
 
-Screen Remote ("the app") is developed by skybear ("we"). This policy explains what data the app
+Remote Screen ("the app") is developed by instyle ("we"). This policy explains what data the app
 handles.
 
 ## Data the app itself handles
